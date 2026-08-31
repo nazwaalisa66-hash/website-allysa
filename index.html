@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TKJ Technology</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #172554, #2563eb);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        nav {
+            background: white;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .post {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .post h2 {
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .post img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .post h3 {
+            color: #2563eb;
+            margin-top: 20px;
+        }
+
+        .video {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            margin-top: 20px;
+        }
+
+        .video iframe {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 12px;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>TKJ TECHNOLOGY</h1>
+    <p>Belajar Teknologi, Komputer, dan Jaringan</p>
+</header>
+
+<nav>
+    <a href="#">Beranda</a>
+    <a href="#artikel">Artikel</a>
+    <a href="#video">Video</a>
+</nav>
+
+<div class="container" id="artikel">
+
+    <article class="post">
+
+        <h2>Mengenal Jaringan Komputer</h2>
+
+        <p>
+            Jaringan komputer adalah sekumpulan komputer dan perangkat
+            yang saling terhubung untuk berkomunikasi dan berbagi data.
+            Jaringan komputer banyak digunakan di sekolah, kantor,
+            rumah, maupun perusahaan.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
+             alt="Perangkat jaringan komputer">
+
+        <h3>Jenis-Jenis Jaringan Komputer</h3>
+
+        <p>
+            Beberapa jenis jaringan komputer yang sering digunakan yaitu
+            LAN, MAN, WAN, dan PAN. LAN biasanya digunakan dalam area
+            kecil seperti sekolah atau rumah, sedangkan WAN dapat
+            menghubungkan jaringan dengan wilayah yang lebih luas.
+        </p>
+
+        <h3>Manfaat Jaringan Komputer</h3>
+
+        <p>
+            Jaringan komputer memiliki banyak manfaat, seperti berbagi
+            file, berbagi printer, berkomunikasi, mengakses internet,
+            dan mempermudah pertukaran informasi.
+        </p>
+
+        <h3 id="video">Video Pembelajaran</h3>
+
+        <p>
+            Berikut video yang dapat membantu memahami dasar-dasar
+            jaringan komputer:
+        </p>
+
+        <div class="video">
+            <iframe
+                src="https://www.youtube.com/embed/3QhU9jd03a0"
+                title="Video pembelajaran jaringan komputer"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </article>
+
+</div>
+
+<footer>
+    <p>© 2026 TKJ Technology | Website Tugas ASJ</p>
+</footer>
+
+</body>
+</html>
